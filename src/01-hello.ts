@@ -1,3 +1,2 @@
-let firstName = 'Dorian'
-firstName = 'Dtrizzle'
-firstName = 1
+let firstName = "Dorian";
+console.log(firstName);
